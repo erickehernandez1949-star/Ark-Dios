@@ -1,0 +1,7 @@
+[build]
+  functions = "netlify/functions"
+  command = "npm install"
+
+# Cron: 9:00 AM Honduras = 15:00 UTC todos los días
+[functions."fcm-send"]
+  schedule = "0 15 * * *"
